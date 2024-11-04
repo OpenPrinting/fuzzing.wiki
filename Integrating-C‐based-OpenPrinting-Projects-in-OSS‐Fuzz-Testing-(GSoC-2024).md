@@ -1,5 +1,3 @@
-# Integrating C-based OpenPrinting Projects in OSS-Fuzz Testing (GSoC 2024)
-
 **Contributor**: ttfish
 
 **Organization**: OpenPrinting, The Linux Foundation 
@@ -60,4 +58,4 @@ To date, integrated OSS-Fuzz harnesses have identified **41** issues with **21 r
 
 ## Ackowledgment
 
-I extend my deepest gratitude to everyone who collaborated on this integration project. Specifically, [Till](https://github.com/tillkamppeter) offered crucial domain expertise in OpenPrinting, guiding the priority and direction of our integration efforts. [Andrei](https://github.com/iosifache) shared his knowledge in C/C++ programming and fuzz testing. [Dongge](https://github.com/DonggeLiu) and [Oliver](https://github.com/oliverchang) provided essential coding insights for OSS-Fuzz and OSS-Fuzz-Gen as authors and maintainers. The integration process was smooth, and participating in open-source community events such as OOSC 2024 and the Ubuntu Summit 2024 was enjoyable. I would also like to thank [Michael R Sweet](https://github.com/michaelrsweet) for helping fix all the reported issues with great patience. None of the progress achieved would have been possible without the invaluable assistance from all of you.
+I extend my deepest gratitude to everyone who collaborated on this integration project. Specifically, [Till](https://github.com/tillkamppeter) offered crucial domain expertise in OpenPrinting, guiding the priority and direction of our integration efforts. [Andrei](https://github.com/iosifache) shared his knowledge in C/C++ programming and fuzz testing. [Dongge](https://github.com/DonggeLiu) and [Oliver](https://github.com/oliverchang) provided essential coding insights for OSS-Fuzz and OSS-Fuzz-Gen as authors and maintainers. The integration process was smooth, and participating in open-source community events such as OOSC 2024 and the Ubuntu Summit 2024 was enjoyable. I would also like to thank [Arjun](https://github.com/pkillarjun) for initializing some of the fuzz harnesses of cups before our integration and helping migrate the ownership of the fuzzing project under OpenPriting. Many thanks to [Michael R Sweet](https://github.com/michaelrsweet) for helping fix all the reported issues with great patience. None of the progress achieved would have been possible without the invaluable assistance from all of you.
