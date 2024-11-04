@@ -12,4 +12,4 @@ OpenPrinting is a free software organization under the Linux Foundation that dev
 - libcupsfilters
 
 ## GSoC
-- [GSoC 2024 - Integrating C-based OpenPrinting Projects in OSS-Fuzz Testing]()
+- [GSoC 2024 - Integrating C-based OpenPrinting Projects in OSS-Fuzz Testing](https://github.com/OpenPrinting/fuzzing/wiki/Integrating-C%E2%80%90based-OpenPrinting-Projects-in-OSS%E2%80%90Fuzz-Testing)
