@@ -10,7 +10,8 @@
 * [OSS-Fuzz](https://github.com/google/oss-fuzz/) Projects
   * [cups](https://github.com/google/oss-fuzz/tree/master/projects/cups)
   * [libcups](https://github.com/google/oss-fuzz/tree/master/projects/libcups)
-* [Ubuntu Summit Materials](https://github.com/iosifache/fuzzingintheopen)
+* [Opportunity Open Source Conference 2024](https://events.canonical.com/event/89/contributions/475/)
+* [Ubuntu Summit 2024](https://events.canonical.com/event/51/contributions/540/) - [Ubuntu Summit Repo](https://github.com/iosifache/fuzzingintheopen)
 
 ## Project Details
 
